@@ -1,0 +1,38 @@
+Instalar nvm la version  queddiga setupe.exe del link de teams
+-----------------------------------------------
+en cmd poner el comando
+nvm install 22.14.0
+-------------------------------
+instalar angular 
+npm install -g @angular/cli@19.1.7
+Ver con ng verion que el angular sea 19.1.7 y node 22.14.0
+Reiniciar computadora
+-----------------------------
+
+Ioni Docs revisar la documentacion y como instalar 
+
+
+En la carpeta del front donde esta el sistema abrirla en visual studio 
+abrir la terminal no sea powershell cambiarlo por command prompt
+para instalar ionic
+
+npm install -g @ionic/cli
+
+----------------------------------------------------
+iniciar proyecto
+
+ionic start appRentas blank --type=angular
+--------------------------
+En las opciones elegir la primer stanalond
+luego en crrearr cuenta indicar que NO
+-----------------------------
+
+Ejecutar con F5 escogerr en mas opciones y luego la de start
+Comparti los datos con angular seleccionar que No 
+
+----------------------
+F12 en laa pagina para activar la funcionaes de desarrollador y
+escoger el tipo de movil
+
+
+
